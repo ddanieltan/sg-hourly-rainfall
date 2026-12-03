@@ -381,6 +381,15 @@
         }
       },
       {
+        "id": "S234",
+        "deviceId": "S234",
+        "name": "S234",
+        "location": {
+          "latitude": 1.29426,
+          "longitude": 103.84856
+        }
+      },
+      {
         "id": "S114",
         "deviceId": "S114",
         "name": "Choa Chu Kang Avenue 4",
@@ -777,6 +786,15 @@
         }
       },
       {
+        "id": "S232",
+        "deviceId": "S232",
+        "name": "S232",
+        "location": {
+          "latitude": 1.33496,
+          "longitude": 103.87407
+        }
+      },
+      {
         "id": "S112",
         "deviceId": "S112",
         "name": "Lim Chu Kang Road",
@@ -793,11 +811,20 @@
           "latitude": 1.30167,
           "longitude": 103.76444
         }
+      },
+      {
+        "id": "S231",
+        "deviceId": "S231",
+        "name": "S231",
+        "location": {
+          "latitude": 1.45384,
+          "longitude": 103.81706
+        }
       }
     ],
     "readings": [
       {
-        "timestamp": "2026-12-03T05:55:00+08:00",
+        "timestamp": "2026-12-04T05:40:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -965,6 +992,10 @@
           },
           {
             "stationId": "S113",
+            "value": 0
+          },
+          {
+            "stationId": "S234",
             "value": 0
           },
           {
@@ -1144,11 +1175,19 @@
             "value": 0
           },
           {
+            "stationId": "S232",
+            "value": 0
+          },
+          {
             "stationId": "S112",
             "value": 0
           },
           {
             "stationId": "S230",
+            "value": 0
+          },
+          {
+            "stationId": "S231",
             "value": 0
           }
         ]
