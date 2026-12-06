@@ -255,6 +255,15 @@
         }
       },
       {
+        "id": "S201",
+        "deviceId": "S201",
+        "name": "Sunset Way",
+        "location": {
+          "latitude": 1.32319,
+          "longitude": 103.76714
+        }
+      },
+      {
         "id": "S90",
         "deviceId": "S90",
         "name": "Bukit Timah Road",
@@ -522,15 +531,6 @@
         "location": {
           "latitude": 1.41076,
           "longitude": 104.04156
-        }
-      },
-      {
-        "id": "S106",
-        "deviceId": "S106",
-        "name": "Jalan Noordin (Pulau Ubin)",
-        "location": {
-          "latitude": 1.4168,
-          "longitude": 103.9673
         }
       },
       {
@@ -815,7 +815,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-06T09:05:00+08:00",
+        "timestamp": "2026-12-06T17:20:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -915,7 +915,7 @@
           },
           {
             "stationId": "S208",
-            "value": 0
+            "value": 0.4
           },
           {
             "stationId": "S129",
@@ -927,6 +927,10 @@
           },
           {
             "stationId": "S127",
+            "value": 0
+          },
+          {
+            "stationId": "S201",
             "value": 0
           },
           {
@@ -947,7 +951,7 @@
           },
           {
             "stationId": "S94",
-            "value": 0
+            "value": 1.2
           },
           {
             "stationId": "S211",
@@ -987,7 +991,7 @@
           },
           {
             "stationId": "S114",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S60",
@@ -999,11 +1003,11 @@
           },
           {
             "stationId": "S66",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S24",
-            "value": 0
+            "value": 2.6
           },
           {
             "stationId": "S23",
@@ -1047,11 +1051,7 @@
           },
           {
             "stationId": "S307",
-            "value": 0
-          },
-          {
-            "stationId": "S106",
-            "value": 0
+            "value": 0.4
           },
           {
             "stationId": "S227",
@@ -1063,15 +1063,15 @@
           },
           {
             "stationId": "S305",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S104",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S148",
-            "value": 0
+            "value": 2.4
           },
           {
             "stationId": "S302",
@@ -1095,11 +1095,11 @@
           },
           {
             "stationId": "S224",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S301",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S908",
@@ -1167,7 +1167,7 @@
           },
           {
             "stationId": "S112",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S230",
