@@ -534,6 +534,15 @@
         }
       },
       {
+        "id": "S106",
+        "deviceId": "S106",
+        "name": "Jalan Noordin (Pulau Ubin)",
+        "location": {
+          "latitude": 1.4168,
+          "longitude": 103.9673
+        }
+      },
+      {
         "id": "S227",
         "deviceId": "S227",
         "name": "Woodlands Drive 62",
@@ -621,6 +630,15 @@
         "location": {
           "latitude": 1.34301,
           "longitude": 103.91971
+        }
+      },
+      {
+        "id": "S224",
+        "deviceId": "S224",
+        "name": "Airport Boulevard",
+        "location": {
+          "latitude": 1.34394,
+          "longitude": 103.98386
         }
       },
       {
@@ -806,7 +824,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-14T04:15:00+08:00",
+        "timestamp": "2026-12-14T17:00:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -1045,6 +1063,10 @@
             "value": 0
           },
           {
+            "stationId": "S106",
+            "value": 0
+          },
+          {
             "stationId": "S227",
             "value": 0
           },
@@ -1085,6 +1107,10 @@
             "value": 0
           },
           {
+            "stationId": "S224",
+            "value": 0
+          },
+          {
             "stationId": "S301",
             "value": 0
           },
@@ -1102,7 +1128,7 @@
           },
           {
             "stationId": "S71",
-            "value": 0
+            "value": 0.8
           },
           {
             "stationId": "S904",
