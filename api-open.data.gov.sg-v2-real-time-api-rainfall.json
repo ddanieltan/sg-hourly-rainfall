@@ -815,7 +815,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-15T14:55:00+08:00",
+        "timestamp": "2026-12-16T11:00:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -843,7 +843,7 @@
           },
           {
             "stationId": "S213",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S80",
