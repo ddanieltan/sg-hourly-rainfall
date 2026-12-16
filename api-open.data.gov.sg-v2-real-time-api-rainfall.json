@@ -633,15 +633,6 @@
         }
       },
       {
-        "id": "S224",
-        "deviceId": "S224",
-        "name": "Airport Boulevard",
-        "location": {
-          "latitude": 1.34394,
-          "longitude": 103.98386
-        }
-      },
-      {
         "id": "S301",
         "deviceId": "S301",
         "name": "Neo Tiew Lane 2",
@@ -824,7 +815,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-16T22:45:00+08:00",
+        "timestamp": "2026-12-17T06:40:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -860,7 +851,7 @@
           },
           {
             "stationId": "S81",
-            "value": 0.4
+            "value": 0
           },
           {
             "stationId": "S40",
@@ -888,7 +879,7 @@
           },
           {
             "stationId": "S06",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S100",
@@ -920,7 +911,7 @@
           },
           {
             "stationId": "S184",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S208",
@@ -1104,10 +1095,6 @@
           },
           {
             "stationId": "S300",
-            "value": 0
-          },
-          {
-            "stationId": "S224",
             "value": 0
           },
           {
