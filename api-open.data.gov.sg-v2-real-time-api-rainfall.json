@@ -309,6 +309,15 @@
         }
       },
       {
+        "id": "S11",
+        "deviceId": "S11",
+        "name": "Choa Chu Kang Road",
+        "location": {
+          "latitude": 1.36795,
+          "longitude": 103.69576
+        }
+      },
+      {
         "id": "S211",
         "deviceId": "S211",
         "name": "Kranji Road",
@@ -824,7 +833,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-18T15:05:00+08:00",
+        "timestamp": "2026-12-18T22:15:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -960,6 +969,10 @@
           },
           {
             "stationId": "S94",
+            "value": 0
+          },
+          {
+            "stationId": "S11",
             "value": 0
           },
           {
