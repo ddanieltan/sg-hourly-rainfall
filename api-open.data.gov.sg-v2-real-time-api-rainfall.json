@@ -606,6 +606,15 @@
         }
       },
       {
+        "id": "S303",
+        "deviceId": "S303",
+        "name": "Ponyan Reservoir",
+        "location": {
+          "latitude": 1.38375,
+          "longitude": 103.65817
+        }
+      },
+      {
         "id": "S102",
         "deviceId": "S102",
         "name": "Semakau Island",
@@ -815,7 +824,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-27T14:25:00+08:00",
+        "timestamp": "2026-12-27T21:50:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -835,7 +844,7 @@
           },
           {
             "stationId": "S214",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S215",
@@ -915,7 +924,7 @@
           },
           {
             "stationId": "S208",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S129",
@@ -943,7 +952,7 @@
           },
           {
             "stationId": "S209",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S50",
@@ -987,7 +996,7 @@
           },
           {
             "stationId": "S113",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S234",
@@ -1003,7 +1012,7 @@
           },
           {
             "stationId": "S64",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S66",
@@ -1047,7 +1056,7 @@
           },
           {
             "stationId": "S900",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S109",
@@ -1067,11 +1076,11 @@
           },
           {
             "stationId": "S228",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S305",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S104",
@@ -1086,6 +1095,10 @@
             "value": 0
           },
           {
+            "stationId": "S303",
+            "value": 0
+          },
+          {
             "stationId": "S102",
             "value": 0
           },
@@ -1095,7 +1108,7 @@
           },
           {
             "stationId": "S300",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S224",
@@ -1111,11 +1124,11 @@
           },
           {
             "stationId": "S909",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S907",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S71",
