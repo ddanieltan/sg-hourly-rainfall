@@ -606,15 +606,6 @@
         }
       },
       {
-        "id": "S303",
-        "deviceId": "S303",
-        "name": "Ponyan Reservoir",
-        "location": {
-          "latitude": 1.38375,
-          "longitude": 103.65817
-        }
-      },
-      {
         "id": "S102",
         "deviceId": "S102",
         "name": "Semakau Island",
@@ -824,7 +815,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-27T21:50:00+08:00",
+        "timestamp": "2026-12-28T03:00:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -832,19 +823,19 @@
           },
           {
             "stationId": "S219",
-            "value": 0
+            "value": 2.2
           },
           {
             "stationId": "S216",
-            "value": 0
+            "value": 1.2
           },
           {
             "stationId": "S217",
-            "value": 0
+            "value": 0.6
           },
           {
             "stationId": "S214",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S215",
@@ -856,15 +847,15 @@
           },
           {
             "stationId": "S80",
-            "value": 0
+            "value": 1.8
           },
           {
             "stationId": "S81",
-            "value": 0
+            "value": 0.8
           },
           {
             "stationId": "S40",
-            "value": 0
+            "value": 1.8
           },
           {
             "stationId": "S84",
@@ -880,7 +871,7 @@
           },
           {
             "stationId": "S88",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S43",
@@ -888,7 +879,7 @@
           },
           {
             "stationId": "S06",
-            "value": 0
+            "value": 0.8
           },
           {
             "stationId": "S100",
@@ -896,7 +887,7 @@
           },
           {
             "stationId": "S221",
-            "value": 0
+            "value": 1.2
           },
           {
             "stationId": "S222",
@@ -904,7 +895,7 @@
           },
           {
             "stationId": "S08",
-            "value": 0
+            "value": 3.8
           },
           {
             "stationId": "S07",
@@ -916,15 +907,15 @@
           },
           {
             "stationId": "S220",
-            "value": 0
+            "value": 1.4
           },
           {
             "stationId": "S184",
-            "value": 0
+            "value": 1
           },
           {
             "stationId": "S208",
-            "value": 0
+            "value": 1.2
           },
           {
             "stationId": "S129",
@@ -952,7 +943,7 @@
           },
           {
             "stationId": "S209",
-            "value": 0
+            "value": 1.4
           },
           {
             "stationId": "S50",
@@ -960,7 +951,7 @@
           },
           {
             "stationId": "S94",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S11",
@@ -968,7 +959,7 @@
           },
           {
             "stationId": "S211",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S132",
@@ -984,7 +975,7 @@
           },
           {
             "stationId": "S910",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S115",
@@ -1012,7 +1003,7 @@
           },
           {
             "stationId": "S64",
-            "value": 0
+            "value": 0.6
           },
           {
             "stationId": "S66",
@@ -1028,11 +1019,11 @@
           },
           {
             "stationId": "S69",
-            "value": 0
+            "value": 1.8
           },
           {
             "stationId": "S123",
-            "value": 0
+            "value": 0.6
           },
           {
             "stationId": "S120",
@@ -1052,27 +1043,27 @@
           },
           {
             "stationId": "S306",
-            "value": 0
+            "value": 0.6
           },
           {
             "stationId": "S900",
-            "value": 0
+            "value": 3.2
           },
           {
             "stationId": "S109",
-            "value": 0
+            "value": 1.6
           },
           {
             "stationId": "S307",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S106",
-            "value": 0
+            "value": 0.4
           },
           {
             "stationId": "S227",
-            "value": 0
+            "value": 1.6
           },
           {
             "stationId": "S228",
@@ -1084,7 +1075,7 @@
           },
           {
             "stationId": "S104",
-            "value": 0
+            "value": 3.4
           },
           {
             "stationId": "S148",
@@ -1092,10 +1083,6 @@
           },
           {
             "stationId": "S302",
-            "value": 0
-          },
-          {
-            "stationId": "S303",
             "value": 0
           },
           {
@@ -1120,15 +1107,15 @@
           },
           {
             "stationId": "S908",
-            "value": 0
+            "value": 2.6
           },
           {
             "stationId": "S909",
-            "value": 0
+            "value": 0.6
           },
           {
             "stationId": "S907",
-            "value": 0
+            "value": 0.4
           },
           {
             "stationId": "S71",
@@ -1144,11 +1131,11 @@
           },
           {
             "stationId": "S308",
-            "value": 0
+            "value": 2
           },
           {
             "stationId": "S902",
-            "value": 0
+            "value": 0.6
           },
           {
             "stationId": "S903",
@@ -1168,7 +1155,7 @@
           },
           {
             "stationId": "S78",
-            "value": 0
+            "value": 2.6
           },
           {
             "stationId": "S111",
@@ -1188,7 +1175,7 @@
           },
           {
             "stationId": "S231",
-            "value": 0
+            "value": 0.8
           }
         ]
       }
