@@ -741,15 +741,6 @@
         }
       },
       {
-        "id": "S33",
-        "deviceId": "S33",
-        "name": "Jurong Pier Road",
-        "location": {
-          "latitude": 1.3082,
-          "longitude": 103.71
-        }
-      },
-      {
         "id": "S77",
         "deviceId": "S77",
         "name": "Alexandra Road",
@@ -833,7 +824,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-28T11:10:00+08:00",
+        "timestamp": "2026-12-28T20:20:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -841,7 +832,7 @@
           },
           {
             "stationId": "S219",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S216",
@@ -869,7 +860,7 @@
           },
           {
             "stationId": "S81",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S40",
@@ -909,7 +900,7 @@
           },
           {
             "stationId": "S222",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S08",
@@ -925,15 +916,15 @@
           },
           {
             "stationId": "S220",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S184",
-            "value": 0.4
+            "value": 0
           },
           {
             "stationId": "S208",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S129",
@@ -957,7 +948,7 @@
           },
           {
             "stationId": "S92",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S209",
@@ -1025,7 +1016,7 @@
           },
           {
             "stationId": "S66",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S24",
@@ -1073,7 +1064,7 @@
           },
           {
             "stationId": "S307",
-            "value": 0.6
+            "value": 0
           },
           {
             "stationId": "S106",
@@ -1129,7 +1120,7 @@
           },
           {
             "stationId": "S908",
-            "value": 0.2
+            "value": 0
           },
           {
             "stationId": "S909",
@@ -1161,10 +1152,6 @@
           },
           {
             "stationId": "S903",
-            "value": 0
-          },
-          {
-            "stationId": "S33",
             "value": 0
           },
           {
@@ -1201,7 +1188,7 @@
           },
           {
             "stationId": "S231",
-            "value": 0.2
+            "value": 0
           }
         ]
       }
