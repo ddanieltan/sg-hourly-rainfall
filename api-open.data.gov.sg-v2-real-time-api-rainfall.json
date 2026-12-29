@@ -741,6 +741,15 @@
         }
       },
       {
+        "id": "S33",
+        "deviceId": "S33",
+        "name": "Jurong Pier Road",
+        "location": {
+          "latitude": 1.3082,
+          "longitude": 103.71
+        }
+      },
+      {
         "id": "S77",
         "deviceId": "S77",
         "name": "Alexandra Road",
@@ -824,7 +833,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-29T06:50:00+08:00",
+        "timestamp": "2026-12-29T12:50:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -932,7 +941,7 @@
           },
           {
             "stationId": "S203",
-            "value": 0
+            "value": 0.2
           },
           {
             "stationId": "S127",
@@ -976,7 +985,7 @@
           },
           {
             "stationId": "S119",
-            "value": 0
+            "value": 0.4
           },
           {
             "stationId": "S117",
@@ -1152,6 +1161,10 @@
           },
           {
             "stationId": "S903",
+            "value": 0
+          },
+          {
+            "stationId": "S33",
             "value": 0
           },
           {
