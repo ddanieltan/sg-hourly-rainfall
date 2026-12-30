@@ -345,6 +345,15 @@
         }
       },
       {
+        "id": "S117",
+        "deviceId": "S117",
+        "name": "Banyan Road (Jurong Island)",
+        "location": {
+          "latitude": 1.2542,
+          "longitude": 103.6741
+        }
+      },
+      {
         "id": "S910",
         "deviceId": "S910",
         "name": "S910",
@@ -732,15 +741,6 @@
         }
       },
       {
-        "id": "S33",
-        "deviceId": "S33",
-        "name": "Jurong Pier Road",
-        "location": {
-          "latitude": 1.3082,
-          "longitude": 103.71
-        }
-      },
-      {
         "id": "S77",
         "deviceId": "S77",
         "name": "Alexandra Road",
@@ -824,7 +824,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-30T17:45:00+08:00",
+        "timestamp": "2026-12-31T01:55:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -976,6 +976,10 @@
           },
           {
             "stationId": "S119",
+            "value": 0
+          },
+          {
+            "stationId": "S117",
             "value": 0
           },
           {
@@ -1148,10 +1152,6 @@
           },
           {
             "stationId": "S903",
-            "value": 0
-          },
-          {
-            "stationId": "S33",
             "value": 0
           },
           {
