@@ -345,15 +345,6 @@
         }
       },
       {
-        "id": "S117",
-        "deviceId": "S117",
-        "name": "Banyan Road (Jurong Island)",
-        "location": {
-          "latitude": 1.2542,
-          "longitude": 103.6741
-        }
-      },
-      {
         "id": "S910",
         "deviceId": "S910",
         "name": "S910",
@@ -833,7 +824,7 @@
     ],
     "readings": [
       {
-        "timestamp": "2026-12-30T10:05:00+08:00",
+        "timestamp": "2026-12-30T17:45:00+08:00",
         "data": [
           {
             "stationId": "S218",
@@ -985,10 +976,6 @@
           },
           {
             "stationId": "S119",
-            "value": 0
-          },
-          {
-            "stationId": "S117",
             "value": 0
           },
           {
